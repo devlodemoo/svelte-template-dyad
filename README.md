@@ -1,1 +1,1 @@
-# svelte-template-dyad
+# Svelte template dyad
